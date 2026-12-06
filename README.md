@@ -11,6 +11,7 @@
 | [Bangla Video Script](./content-creation/bangla-video-script/) | স্বাভাবিক বাংলা ভয়েসওভার স্ক্রিপ্ট, দর্শকের মনোযোগ ও CSE সংযোগ। |
 | [Claude Long-Form Video Production](./content-creation/claude-long-form-video-production/) | দীর্ঘ ভিডিও প্রোডাকশন, অ্যানিমেশন ও একাধিক সেশনে কাজের ধারাবাহিকতা। |
 | [Universal 2D Character Animation](./content-creation/universal-2d-character-animation/) | পূর্ণাঙ্গ মানব চরিত্র, স্বাভাবিক নড়াচড়া, ত্রুটি সংশোধন ও সম্পূর্ণ 2D অ্যানিমেশন পুনরায় তৈরি। |
+| [Universal Portfolio Website](./web-development/universal-portfolio/) | ব্যক্তির তথ্য ও প্রকাশযোগ্য লিংক সংগ্রহ করে পোর্টফোলিও ওয়েবসাইট তৈরি। সঙ্গে ভিজুয়াল রেফারেন্স PDF। |
 
 ## কীভাবে ব্যবহার করবেন
 
