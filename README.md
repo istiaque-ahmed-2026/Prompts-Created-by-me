@@ -13,6 +13,7 @@
 | [Universal 2D Character Animation](./content-creation/universal-2d-character-animation/) | পূর্ণাঙ্গ মানব চরিত্র, স্বাভাবিক নড়াচড়া, ত্রুটি সংশোধন ও সম্পূর্ণ 2D অ্যানিমেশন পুনরায় তৈরি। |
 | [Universal Portfolio Website](./web-development/universal-portfolio/) | ব্যক্তির তথ্য ও প্রকাশযোগ্য লিংক সংগ্রহ করে পোর্টফোলিও ওয়েবসাইট তৈরি। সঙ্গে ভিজুয়াল রেফারেন্স PDF। |
 | [Claude 16:9 to 9:16 Video Conversion](./content-creation/claude-16x9-to-9x16-video-conversion/) | ল্যান্ডস্কেপ ভিডিওকে মূল তথ্য, অ্যানিমেশন ও ভিজুয়াল পরিচয় বজায় রেখে Shorts ও Reels-এর জন্য ভার্টিক্যাল ভিডিওতে পুনর্নির্মাণ। |
+| [Universal Web App Deployment & Google Authentication](./web-development/universal-web-app-deployment-google-authentication/) | GitHub, Vercel, Supabase, Google OAuth, Cloud Save, Migration, Security Testing ও Production Release-এর ছয় ধাপের পূর্ণাঙ্গ মাস্টার প্রম্পট। |
 
 ## কীভাবে ব্যবহার করবেন
 
