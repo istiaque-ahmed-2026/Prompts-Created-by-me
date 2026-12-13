@@ -15,6 +15,7 @@
 | [Claude 16:9 to 9:16 Video Conversion](./content-creation/claude-16x9-to-9x16-video-conversion/) | ল্যান্ডস্কেপ ভিডিওকে মূল তথ্য, অ্যানিমেশন ও ভিজুয়াল পরিচয় বজায় রেখে Shorts ও Reels-এর জন্য ভার্টিক্যাল ভিডিওতে পুনর্নির্মাণ। |
 | [Universal Web App Deployment & Google Authentication](./web-development/universal-web-app-deployment-google-authentication/) | GitHub, Vercel, Supabase, Google OAuth, Cloud Save, Migration, Security Testing ও Production Release-এর ছয় ধাপের পূর্ণাঙ্গ মাস্টার প্রম্পট। |
 | [Claude Documentary Video Production](./content-creation/claude-documentary-video-production/PROMPT.md) | Universal Master Prompt V2.0: ডকুমেন্টারি স্টোরিটেলিং, মোশন গ্রাফিক্স, সিনেমাটিক সাউন্ড ডিজাইন, HyperFrames ও কোয়ালিটি কন্ট্রোল। |
+| [Easy English Written Prompt](./academic/easy-english-written-prompt/) | যেকোনো বিষয়ের লেখা সহজ, ছোট ও পরীক্ষায় লেখার উপযোগী ইংরেজিতে রূপান্তর; মূল বাক্যের সংখ্যা ও কাঠামো বজায় রাখা। |
 
 ## কীভাবে ব্যবহার করবেন
 
