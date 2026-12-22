@@ -6,7 +6,7 @@
 
 | বিষয় | কী কাজে ব্যবহার করবেন |
 | --- | --- |
-| [Exam-Focused Slide Notes](./academic/exam-focused-slide-notes/) | লেকচার স্লাইড থেকে পরীক্ষার প্রস্তুতি, প্রশ্নোত্তর, রিভিশন নোট ও প্রয়োজনে Word ফাইল। |
+| [Slide Notes Master Prompt](./academic/exam-focused-slide-notes/) | PDF, PPT, Word বা ছবি থেকে সোর্সভিত্তিক সম্পূর্ণ বা সাজেশন অনুযায়ী নোট, সহজ ইংরেজিতে পরীক্ষার উত্তর, সঠিক slide reference ও প্রয়োজনে editable Word ফাইল। |
 | [Assignment & Word Formatting](./academic/assignment-word-formatting/) | শিক্ষকের নির্দেশনা অনুযায়ী অ্যাসাইনমেন্ট এবং নির্দিষ্ট ফরম্যাটের editable Word ফাইল। |
 | [Bangla Video Script](./content-creation/bangla-video-script/) | স্বাভাবিক বাংলা ভয়েসওভার স্ক্রিপ্ট, দর্শকের মনোযোগ ও CSE সংযোগ। |
 | [Claude Long-Form Video Production](./content-creation/claude-long-form-video-production/) | দীর্ঘ ভিডিও প্রোডাকশন, অ্যানিমেশন ও একাধিক সেশনে কাজের ধারাবাহিকতা। |
